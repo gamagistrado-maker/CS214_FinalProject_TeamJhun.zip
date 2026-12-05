@@ -15,9 +15,8 @@
 | Team Member | Role | Primary Focus |
 | :--- | :--- | :--- |
 | **Gary Luis Ramos Magistrado** | Lead Developer — Model & Architecture | OOP hierarchy (`Payable`, `Vehicle`, `Motorcycle`, `Tricycle`, `Car`), custom exceptions, polymorphic billing, `ConsoleTest`, and SRS |
-| **Teammate 2 (TBD)** | Storage & Persistence Developer | `ParkingStore` interface, `FileParkingStore` CSV read/write, and damaged-line recovery |
-| **Teammate 3 (TBD)** | Swing GUI Developer | `MainWindow`, `ParkVehicleDialog`, `EditCheckoutDialog`, table sorting/filtering, and UI validation |
-| **Teammate 4 (TBD)** | QA & Documentation Lead | End-to-end test verification, Javadoc audit, screenshots, and user documentation |
+| **Teammate 2 (TBD)** | Swing GUI Developer | MainWindow, ParkVehicleDialog, EditCheckoutDialog, table sorting/filtering, UI validation, and GUI testing.|
+| **Teammate 3 (TBD)** | Core Logic & Integration Developer | Core parking operations, vehicle parking and checkout logic, integration of storage and GUI, end-to-end testing, and error handling.
 
 ---
 
