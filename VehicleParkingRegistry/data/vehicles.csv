@@ -1,0 +1,9 @@
+type,plateNumber,ownerName,slotNumber,hoursParked,currentlyParked,extraOption
+Motorcycle,MTR-9012,Mateo Mendoza,M-01,2.50,true,true
+Car,ABC-1234,Camille Villanueva,C-01,4.00,true,Sedan
+Tricycle,TRC-3456,Danilo Bautista,T-01,3.00,true,true
+Car,XYZ-5678,Rafael Navarro,C-02,1.50,false,SUV
+Motorcycle,MTR-4410,Clarissa Soriano,M-02,5.00,true,false
+Tricycle,TRC-7821,Noel Pascual,T-02,2.00,false,false
+Car,CAR-8801,Bianca Dela Cruz,C-03,6.00,true,SUV
+Car,KLM-2045,Lorenzo Mercado,C-04,3.50,false,Sedan
