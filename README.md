@@ -166,6 +166,8 @@ VehicleParkingRegistry/
 | Date | Contributor | Summary of Work |
 | :--- | :--- | :--- |
 | 2026-11-17 | Gary Luis Ramos Magistrado | Implemented `exceptions`, `model`, `storage`, and `gui` packages, `Main.java`, `ConsoleTest.java`, sample `data/vehicles.csv`, `SRS.md`, and `README.md`. |
+| 2026-12-7 | Mathew Sebastian T. Monay | MainWindow, ParkVehicleDialog, EditCheckoutDialog, table sorting/filtering, UI validation, and GUI testing.|
+| 2026-12-7 | Mar Jhun Goleta | Core parking operations, vehicle parking and checkout logic, integration of storage and GUI, end-to-end testing, and error handling.
 | TBD | Team Members | Peer review, live Swing UI screenshot capture, and final presentation demo recording. |
 
 ---
