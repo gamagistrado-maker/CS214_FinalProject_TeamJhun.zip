@@ -90,19 +90,19 @@ Open a terminal inside the `VehicleParkingRegistry/` root directory:
 ### Screen 1: Main Registry Dashboard (`MainWindow`)
 - Launch the app to inspect the live table of parked and checked-out vehicles along with the **Occupied Slots (`X / 30`)**, **Total Registered Vehicles**, and **Total Registry Revenue** summary cards.
 - Use the **Search (Plate / Owner)** box and the **Vehicle Type** / **Status** dropdowns to filter records in real time, or click any column header to sort.
-![Main Window](VehicleParkingRegistry/screenshots/main-window.png)
+![Main Window](screenshots/main-window.png)
 
 ### Screen 2: Park New Vehicle (`ParkVehicleDialog`)
 - Click **Park Vehicle** on the bottom action bar.
 - Choose **Motorcycle**, **Tricycle**, or **Car**; the subclass option row automatically switches to **Include Helmet Locker**, **Include Sidecar Cover**, or **Sedan / SUV**.
 - Enter a unique plate number (e.g., `NGA-4021`), owner name, slot number, and hours parked, verify the live **Estimated Fee**, and click **Park Vehicle** to save.
-![Park Vehicle Dialog](VehicleParkingRegistry/screenshots/park-vehicle.png)
+![Park Vehicle Dialog](screenshots/park-vehicle.png)
 
 ### Screen 3: Edit Record, Discount Preview & Check-Out (`EditCheckoutDialog`)
 - Select any vehicle row in the table and click **Edit / Check-Out** (or double-click the row).
 - Update owner details, slot number, hours parked, or subclass options, and optionally test a discount (`0` to `50` percent) to preview the updated **Total Due**.
 - Click **Preview Receipt** to inspect the breakdown, **Save Changes** to update without checking out, or **Check Out & Receipt** to set status to `Checked Out`, free the slot, and generate the official receipt.
-![Edit Check-Out Dialog](VehicleParkingRegistry/screenshots/edit-checkout.png)
+![Edit Check-Out Dialog](screenshots/edit-checkout.png)
 
 ---
 
