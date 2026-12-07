@@ -5,7 +5,7 @@
 ## Team Information
 
 | Field | Details |
-| :--- | :--- |
+| :--- | :--- | 
 | **Course** | CS 214 - Object-Oriented Programming |
 | **Section** | CS2A (BS Computer Science, Camarines Sur Polytechnic Colleges) |
 | **Academic Year** | AY 2026-2027 |
