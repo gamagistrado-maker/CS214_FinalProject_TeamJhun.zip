@@ -1,6 +1,6 @@
 # Vehicle Parking Registry
 
-**Demo and walkthrough video:** [Watch Project Walkthrough (Placeholder Link)]([https://www.youtube.com/watch?v=XXXXXXXXXXX](https://youtu.be/-K77CUFrEqE?si=ozClcCClAHhRREQc))
+**Demo and walkthrough video:** [Watch Project Walkthrough (Placeholder Link)][https://www.youtube.com/watch?v=XXXXXXXXXXX](https://youtu.be/-K77CUFrEqE?si=ozClcCClAHhRREQc)
 
 ## Team Information
 
