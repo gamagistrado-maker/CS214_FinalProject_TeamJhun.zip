@@ -542,6 +542,5 @@ Motorcycle,MTR-4410,Clarissa Soriano,M-02,5.00,true,false
 | Member Name | Assigned Role | Primary Responsibilities |
 | :--- | :--- | :--- |
 | **Gary Luis Ramos Magistrado** | **Model & Architecture Lead** | Designed package architecture, `Payable` interface, abstract `Vehicle`, subclasses (`Motorcycle`, `Tricycle`, `Car`), custom checked exceptions, polymorphic fee/discount logic, `ConsoleTest`, and core SRS architecture. |
-| **Teammate 2 (TBD — Group Member)** | **Storage & Persistence Lead** | Co-designed `ParkingStore` interface, `FileParkingStore` CSV read/write via `BufferedReader`/`BufferedWriter`, damaged-line recovery warnings, and sample CSV dataset verification. |
-| **Teammate 3 (TBD — Group Member)** | **Swing GUI & Integration Lead** | Co-developed `MainWindow`, `ParkVehicleDialog`, and `EditCheckoutDialog`, Swing table sorting/filtering, wireframe validation, and UI testing. |
-| **Teammate 4 (TBD — Group Member)** | **QA & Documentation Lead** | Compiled traceability matrix, verified Javadoc coverage across all classes, tested edge-case validation dialogs, and finalized `README.md` and screenshots. |
+| **Mathew Sebastian T. Monay** |	**Swing GUI Developer** | MainWindow, ParkVehicleDialog, EditCheckoutDialog, table sorting/filtering, UI validation, and GUI testing. |
+| **Mar Jhun Goleta	Core** | **Logic & Integration Developer** |Core parking operations, vehicle parking and checkout logic, integration of storage and GUI, end-to-end testing, and error handling. |
