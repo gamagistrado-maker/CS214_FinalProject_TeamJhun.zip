@@ -15,9 +15,8 @@
 | Team Member | Role | Primary Focus |
 | :--- | :--- | :--- |
 | **Gary Luis Ramos Magistrado** | Lead Developer — Model & Architecture | OOP hierarchy (`Payable`, `Vehicle`, `Motorcycle`, `Tricycle`, `Car`), custom exceptions, polymorphic billing, `ConsoleTest`, and SRS |
-| **Teammate 2 (TBD)** | Storage & Persistence Developer | `ParkingStore` interface, `FileParkingStore` CSV read/write, and damaged-line recovery |
-| **Teammate 3 (TBD)** | Swing GUI Developer | `MainWindow`, `ParkVehicleDialog`, `EditCheckoutDialog`, table sorting/filtering, and UI validation |
-| **Teammate 4 (TBD)** | QA & Documentation Lead | End-to-end test verification, Javadoc audit, screenshots, and user documentation |
+| **Mathew Sebastian T. Monay** | Swing GUI Developer | MainWindow, ParkVehicleDialog, EditCheckoutDialog, table sorting/filtering, UI validation, and GUI testing.|
+| **Mar Jhun Goleta** | Core Logic & Integration Developer | Core parking operations, vehicle parking and checkout logic, integration of storage and GUI, end-to-end testing, and error handling.
 
 ---
 
@@ -91,19 +90,19 @@ Open a terminal inside the `VehicleParkingRegistry/` root directory:
 ### Screen 1: Main Registry Dashboard (`MainWindow`)
 - Launch the app to inspect the live table of parked and checked-out vehicles along with the **Occupied Slots (`X / 30`)**, **Total Registered Vehicles**, and **Total Registry Revenue** summary cards.
 - Use the **Search (Plate / Owner)** box and the **Vehicle Type** / **Status** dropdowns to filter records in real time, or click any column header to sort.
-- Reference screenshot: `screenshots/main-window.png` *(capture and save after launching GUI)*.
+![Main Window](screenshots/main-window.png) 
 
 ### Screen 2: Park New Vehicle (`ParkVehicleDialog`)
 - Click **Park Vehicle** on the bottom action bar.
 - Choose **Motorcycle**, **Tricycle**, or **Car**; the subclass option row automatically switches to **Include Helmet Locker**, **Include Sidecar Cover**, or **Sedan / SUV**.
 - Enter a unique plate number (e.g., `NGA-4021`), owner name, slot number, and hours parked, verify the live **Estimated Fee**, and click **Park Vehicle** to save.
-- Reference screenshot: `screenshots/park-vehicle-dialog.png` *(capture and save after launching GUI)*.
+![Park Vehicle Dialog](screenshots/park-vehicle.png) 
 
 ### Screen 3: Edit Record, Discount Preview & Check-Out (`EditCheckoutDialog`)
 - Select any vehicle row in the table and click **Edit / Check-Out** (or double-click the row).
 - Update owner details, slot number, hours parked, or subclass options, and optionally test a discount (`0` to `50` percent) to preview the updated **Total Due**.
 - Click **Preview Receipt** to inspect the breakdown, **Save Changes** to update without checking out, or **Check Out & Receipt** to set status to `Checked Out`, free the slot, and generate the official receipt.
-- Reference screenshot: `screenshots/edit-checkout-dialog.png` *(capture and save after launching GUI)*.
+![Edit Check-Out](screenshots/edit-checkout.png) 
 
 ---
 
