@@ -1,7 +1,7 @@
 # Vehicle Parking Registry
 
 **Demo and walkthrough video:** [Watch Project Walkthrough [(https://youtu.be/-K77CUFrEqE?si=ozClcCClAHhRREQc)]
-**Github Repository:** [
+**Github Repository:** [https://github.com/gamagistrado-maker/CS214_FinalProject_TeamJhun.zip.git]
 
 ## Team Information
 
